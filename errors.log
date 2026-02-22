@@ -1,0 +1,2 @@
+[2026-02-22T13:25:12.010493] INVALID LINE: "9780201485677" - DuplicateISBNException: More than one book with same ISBN
+[2026-02-22T13:25:25.013045200] INVALID LINE: "Design Patterns::9780201633610:5" - InvalidBookEntryException: Author is empty
